@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ozon-study-ci-lab14"
+version = "0.1.0"
+description = "Ozon study simulator for CI/CD education"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["ozon_shop*"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
